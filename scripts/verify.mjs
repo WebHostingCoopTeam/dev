@@ -23,6 +23,8 @@ const ROUTES = [
   "sites/dev",
   "sites/whc-theme-example",
   "townhall",
+  "hestia",
+  "hestia/theming",
   "troubleshooting",
 ];
 

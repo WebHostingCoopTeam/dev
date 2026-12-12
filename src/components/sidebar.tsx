@@ -34,6 +34,13 @@ export const DOCS_NAV: { section: string; links: [string, string][] }[] = [
     links: [["/townhall", "Docker Compose (Linux)"]],
   },
   {
+    section: "HestiaNG",
+    links: [
+      ["/hestia", "Run HestiaNG locally"],
+      ["/hestia/theming", "Theming HestiaNG"],
+    ],
+  },
+  {
     section: "Reference",
     links: [["/troubleshooting", "Troubleshooting"]],
   },
