@@ -1,0 +1,16 @@
+/*
+ * Tailwind v4 entry: the shared @webhostingcoop/whc-theme package
+ * imports Tailwind itself plus the --whc-* tokens, @theme mapping,
+ * chrome/chooser component styles, and the class-keyed dark: variant.
+ * Do not also @import "tailwindcss" (preflight/utilities twice).
+ */
+@import "@webhostingcoop/whc-theme/tailwind-v4.css";
+
+@layer base {
+  body {
+    font-family: var(--whc-font-sans);
+    color: var(--whc-text);
+    background: var(--whc-bg);
+    line-height: 1.6;
+  }
+}
