@@ -130,7 +130,7 @@ pnpm --version   # 12.29.0`}
         head={["Repo", "What it is", "Docs"]}
         rows={[
           [<C key="r">whc-theme</C>, "Shared theme package (@webhostingcoop/whc-theme) at the repo root + apps/example specimen site. Published to npm via OIDC on v* tags.", <A key="d" href="/whc-theme">Local development</A>],
-          [<C key="r">webhosting.coop</C>, "Main marketing site, static Next.js export. Currently previewing at preview2027.webhosting.coop; cutover to webhosting.coop is pending approval.", <A key="d" href="/sites/webhosting-coop">Dev environment</A>],
+          [<C key="r">webhosting.coop</C>, "Main marketing site, static Next.js export, live at webhosting.coop.", <A key="d" href="/sites/webhosting-coop">Dev environment</A>],
           [<C key="r">blog</C>, "Tech blog (blog.webhosting.coop), Next.js + Contentlayer2 MDX, static export to GitHub Pages.", <A key="d" href="/sites/blog">Dev environment</A>],
           [<C key="r">dev</C>, "This documentation site (dev.webhosting.coop), static export to GitHub Pages. Also hosts the Townhall Compose stack under townhall/.", <A key="d" href="/sites/dev">Dev environment</A>],
           [<C key="r">townhall</C>, "Member governance app: pnpm monorepo, apps/townhall (Next.js), LegitBlock ledger + forum packages, LDAP auth. Stateful — not a static export.", <A key="d" href="/townhall">Docker Compose</A>],

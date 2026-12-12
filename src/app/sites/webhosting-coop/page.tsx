@@ -8,7 +8,7 @@ export default function MainSitePage() {
     <>
       <PageTitle
         kicker="Static sites"
-        lede="The main marketing site as a static Next.js export: App Router + TypeScript, output: export, whc-theme chrome with site=main. It currently previews at preview2027.webhosting.coop; cutover to webhosting.coop happens on approval — do not hardcode the preview host anywhere new."
+        lede="The main marketing site as a static Next.js export: App Router + TypeScript, output: export, whc-theme chrome with site=main. It is live at webhosting.coop."
       >
         webhosting.coop
       </PageTitle>
@@ -19,7 +19,7 @@ export default function MainSitePage() {
           ["Repo", <C key="r">WebHostingCoopTeam/webhosting.coop</C>],
           ["Stack", "Next.js 15.5 / React 19 / Tailwind CSS 4.1 / TypeScript, pnpm"],
           ["Chrome", <span key="c"><C>@webhostingcoop/whc-theme</C>, <C>site=&quot;main&quot;</C>, chooser in the TopBar</span>],
-          ["Deploy", "GitHub Pages workflow on push to php / NextJS; public/CNAME carries the preview domain"],
+          ["Deploy", "GitHub Pages workflow on push to php / NextJS; public/CNAME carries webhosting.coop"],
           ["Env vars", "None. The site builds with no environment configuration."],
         ]}
       />
@@ -64,12 +64,11 @@ pnpm verify       # routes + internal link/anchor + banned-string checks over ou
         dispatch): pnpm from <C>packageManager</C> via <C>pnpm/action-setup</C>, Node 24,{" "}
         <C>pnpm install --frozen-lockfile</C>, <C>pnpm build</C>, <C>pnpm verify</C>, then{" "}
         <C>upload-pages-artifact</C> / <C>deploy-pages</C>. Branch, PR against the default branch,
-        maintainer merges — merging is deploying to the preview domain until cutover.
+        maintainer merges — merging is deploying to webhosting.coop.
       </P>
-      <Callout title="Preview host is temporary">
-        <C>public/CNAME</C> currently carries <C>preview2027.webhosting.coop</C>. At cutover it flips
-        to <C>webhosting.coop</C>. Reference the site as webhosting.coop in code and docs; mention the
-        preview host only as the current preview.
+      <Callout title="Live at webhosting.coop">
+        <C>public/CNAME</C> carries <C>webhosting.coop</C>. Reference the site as webhosting.coop in
+        code and docs.
       </Callout>
       <P>
         Design deltas for this site (Persuade mode, legacy white page background, CTA recipes) live in
