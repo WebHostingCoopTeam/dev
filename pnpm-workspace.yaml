@@ -1,0 +1,8 @@
+minimumReleaseAgeExclude:
+  - "@webhostingcoop/whc-theme@0.1.4"
+  - postcss@8.5.35
+# pnpm 12 workspace settings for this single-package site.
+# next@15.5.29 still bundles a vulnerable postcss; force the patched
+# release (same version pinned directly in devDependencies).
+overrides:
+  "next>postcss": "8.5.35"

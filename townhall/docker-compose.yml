@@ -1,0 +1,59 @@
+# Townhall local stack (Linux). See https://dev.webhosting.coop/townhall
+#
+# Expected sibling layout (build context is the parent directory):
+#   <parent>/dev/       this repo (compose file lives in dev/townhall/)
+#   <parent>/townhall/  WebHostingCoopTeam/townhall clone
+#
+# Default: app only, embedded mock LDAP directory (no LDAP_URL set),
+# file-backed LegitBlock + forum stores on the townhall-data volume.
+# Optional real LDAP:  docker compose --profile ldap up --build
+#   plus LDAP_* values in .env (see .env.example). The LDAP profile is
+#   UNVERIFIED against a live daemon; the mock directory is the
+#   supported default.
+
+services:
+  townhall:
+    build:
+      context: ../..
+      dockerfile: dev/townhall/Dockerfile
+    image: whc-townhall:local
+    ports:
+      - "${TOWNHALL_PORT:-3000}:3000"
+    environment:
+      NODE_ENV: production
+      LEGITBLOCK_DATA_DIR: /data/legitblock
+      FORUM_DATA_DIR: /data/forum
+      # Empty LDAP_URL = embedded mock directory (alice/bob/carol/
+      # david/elena, demo credentials documented on the docs page).
+      LDAP_URL: "${LDAP_URL:-}"
+      LDAP_BASE_DN: "${LDAP_BASE_DN:-dc=townhall,dc=coop}"
+      LDAP_BIND_DN: "${LDAP_BIND_DN:-}"
+      LDAP_BIND_PASSWORD: "${LDAP_BIND_PASSWORD:-}"
+    volumes:
+      - townhall-data:/data
+    restart: unless-stopped
+
+  # Optional OpenLDAP for exercising the real LDAP auth path.
+  # Seeded from ./ldap/seed.ldif (same demo personas). UNVERIFIED:
+  # memberOf overlay behaviour and seed application have not been
+  # confirmed against a live daemon; treat role mapping as to-check.
+  ldap:
+    image: osixia/openldap:1.5.0
+    profiles: ["ldap"]
+    command: --copy-service
+    environment:
+      LDAP_ORGANISATION: "Web Hosting Cooperative"
+      LDAP_DOMAIN: "townhall.coop"
+      LDAP_ADMIN_PASSWORD: "${LDAP_ADMIN_PASSWORD:-townhall-admin}"
+    ports:
+      - "127.0.0.1:389:389"
+    volumes:
+      - ldap-data:/var/lib/ldap
+      - ldap-config:/etc/ldap/slapd.d
+      - ./ldap:/container/service/slapd/assets/config/bootstrap/ldif/custom:ro
+    restart: unless-stopped
+
+volumes:
+  townhall-data:
+  ldap-data:
+  ldap-config:

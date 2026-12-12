@@ -1,0 +1,8 @@
+# Build context is the parent of dev/ + townhall/; only townhall/
+# sources are needed. Keep sibling repos and build output out.
+*
+!townhall/
+!townhall/**
+**/node_modules
+**/.next
+townhall/apps/townhall/data

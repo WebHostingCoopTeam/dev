@@ -1,0 +1,102 @@
+# Townhall demo directory seed (UNVERIFIED against a live OpenLDAP).
+# Mirrors the embedded mock directory personas so the real LDAP auth
+# path can be exercised with the same logins. Demo credentials only —
+# never use this seed outside local development.
+
+dn: ou=members,dc=townhall,dc=coop
+objectClass: organizationalUnit
+ou: members
+
+dn: ou=groups,dc=townhall,dc=coop
+objectClass: organizationalUnit
+ou: groups
+
+dn: uid=alice,ou=members,dc=townhall,dc=coop
+objectClass: inetOrgPerson
+objectClass: posixAccount
+uid: alice
+cn: alice
+displayName: Alice Walker
+sn: Walker
+mail: alice@legitblock.org
+title: Board President / Worker-Owner
+uidNumber: 1001
+gidNumber: 1001
+homeDirectory: /home/alice
+userPassword: password123
+
+dn: uid=bob,ou=members,dc=townhall,dc=coop
+objectClass: inetOrgPerson
+objectClass: posixAccount
+uid: bob
+cn: bob
+displayName: Bob Chen
+sn: Chen
+mail: bob@legitblock.org
+title: Corporate Secretary
+uidNumber: 1002
+gidNumber: 1001
+homeDirectory: /home/bob
+userPassword: password123
+
+dn: uid=carol,ou=members,dc=townhall,dc=coop
+objectClass: inetOrgPerson
+objectClass: posixAccount
+uid: carol
+cn: carol
+displayName: Carol Martinez
+sn: Martinez
+mail: carol@legitblock.org
+title: Chief Financial Officer / Treasurer
+uidNumber: 1003
+gidNumber: 1001
+homeDirectory: /home/carol
+userPassword: password123
+
+dn: uid=david,ou=members,dc=townhall,dc=coop
+objectClass: inetOrgPerson
+objectClass: posixAccount
+uid: david
+cn: david
+displayName: David Kim
+sn: Kim
+mail: david@legitblock.org
+title: Voting Member / Shareholder
+uidNumber: 1004
+gidNumber: 1001
+homeDirectory: /home/david
+userPassword: password123
+
+dn: uid=elena,ou=members,dc=townhall,dc=coop
+objectClass: inetOrgPerson
+objectClass: posixAccount
+uid: elena
+cn: elena
+displayName: Elena Rostova
+sn: Rostova
+mail: elena@legitblock.org
+title: Worker Member / Operations Lead
+uidNumber: 1005
+gidNumber: 1001
+homeDirectory: /home/elena
+userPassword: password123
+
+dn: cn=board,ou=groups,dc=townhall,dc=coop
+objectClass: groupOfNames
+cn: board
+member: uid=alice,ou=members,dc=townhall,dc=coop
+
+dn: cn=officers,ou=groups,dc=townhall,dc=coop
+objectClass: groupOfNames
+cn: officers
+member: uid=bob,ou=members,dc=townhall,dc=coop
+member: uid=carol,ou=members,dc=townhall,dc=coop
+
+dn: cn=members,ou=groups,dc=townhall,dc=coop
+objectClass: groupOfNames
+cn: members
+member: uid=alice,ou=members,dc=townhall,dc=coop
+member: uid=bob,ou=members,dc=townhall,dc=coop
+member: uid=carol,ou=members,dc=townhall,dc=coop
+member: uid=david,ou=members,dc=townhall,dc=coop
+member: uid=elena,ou=members,dc=townhall,dc=coop
