@@ -98,7 +98,7 @@ pnpm --filter @hestiacp/panel theme:check`}
         <li><strong>Login page unthemed:</strong> login renders before account theme selection in some flows — check the default theme path, not just the logged-in pages.</li>
       </UL>
 
-      <PrevNext prev={["/hestia", "Run HestiaNG locally"]} next={["/troubleshooting", "Troubleshooting"]} />
+      <PrevNext prev={["/hestia", "Run HestiaNG locally"]} next={["/hestia/machine", "HestiaNG on a machine"]} />
     </>
   );
 }
