@@ -1,5 +1,8 @@
 # WebHosting.coop developer docs
 
+[![GitHub Pages](https://github.com/WebHostingCoopTeam/dev/actions/workflows/pages.yml/badge.svg)](https://github.com/WebHostingCoopTeam/dev/actions/workflows/pages.yml)
+[![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-blue.svg)](LICENSE)
+
 The developer documentation site for WebHosting.coop, live at
 [dev.webhosting.coop](https://dev.webhosting.coop): whc-theme local
 development on Windows/macOS/Linux, a full dev environment page per
@@ -51,4 +54,5 @@ upload-pages-artifact, deploy-pages). Merging a PR is deploying.
 
 ## License
 
-GPL-3.0-only. See [LICENSE](LICENSE).
+GPL-3.0-only. See [LICENSE](LICENSE). Contributions welcome — see
+[CONTRIBUTING.md](CONTRIBUTING.md).
