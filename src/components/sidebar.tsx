@@ -38,6 +38,7 @@ export const DOCS_NAV: { section: string; links: [string, string][] }[] = [
     links: [
       ["/hestia", "Run HestiaNG locally"],
       ["/hestia/theming", "Theming HestiaNG"],
+      ["/hestia/machine", "HestiaNG on a machine"],
     ],
   },
   {

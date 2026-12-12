@@ -25,6 +25,7 @@ const ROUTES = [
   "townhall",
   "hestia",
   "hestia/theming",
+  "hestia/machine",
   "troubleshooting",
 ];
 

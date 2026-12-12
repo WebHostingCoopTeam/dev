@@ -89,7 +89,7 @@ pnpm --version   # 12.29.0`}
         <li>macOS/Windows steps in these docs are marked unverified until a contributor confirms them — if a step worked (or did not) for you, that report is a docs PR.</li>
       </UL>
 
-      <PrevNext prev={["/hestia/theming", "Theming HestiaNG"]} />
+      <PrevNext prev={["/hestia/machine", "HestiaNG on a machine"]} />
     </>
   );
 }
