@@ -123,5 +123,5 @@ order is the reading order and the prev/next order.
   job, shipped to every site at once.
 - Don't add tabbed OS switchers, accordions for primary instructions,
   or client-side search chrome; static, stacked, and searchable wins.
-- Don't hardcode the main site's preview host (preview2027) as if
-  permanent; it is the current preview until cutover.
+- Reference the main site as webhosting.coop; it is live there
+  now — don't reintroduce a preview host for it.

@@ -46,7 +46,7 @@ export default function HomePage() {
       <Table
         head={["Site", "Repo", "Production", "Local port"]}
         rows={[
-          ["Main site", <C key="r">WebHostingCoopTeam/webhosting.coop</C>, "webhosting.coop (preview2027.webhosting.coop until cutover)", "3000"],
+          ["Main site", <C key="r">WebHostingCoopTeam/webhosting.coop</C>, "webhosting.coop", "3000"],
           ["Blog", <C key="r">WebHostingCoopTeam/blog</C>, "blog.webhosting.coop", "3000"],
           ["Dev docs (this site)", <C key="r">WebHostingCoopTeam/dev</C>, "dev.webhosting.coop", "3005"],
           ["Theme package + example", <C key="r">WebHostingCoopTeam/whc-theme</C>, "npm: @webhostingcoop/whc-theme", "3000 (example)"],
