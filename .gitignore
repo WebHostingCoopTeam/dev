@@ -7,3 +7,6 @@ next-env.d.ts
 .env.local
 townhall/.env
 .DS_Store
+.env.*
+!.env.example
+*.log
