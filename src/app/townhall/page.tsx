@@ -162,7 +162,7 @@ pnpm build        # pnpm -r build`}
         <A href="https://github.com/WebHostingCoopTeam/townhall">townhall repo</A>.
       </P>
 
-      <PrevNext prev={["/sites/whc-theme-example", "whc-theme example"]} next={["/troubleshooting", "Troubleshooting"]} />
+      <PrevNext prev={["/sites/whc-theme-example", "whc-theme example"]} next={["/hestia", "Run HestiaNG locally"]} />
     </>
   );
 }

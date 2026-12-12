@@ -7,6 +7,7 @@ const CARDS: [string, string, string][] = [
   ["/whc-theme/architecture", "Presets, chooser & chrome", "How the six presets, ThemeProvider/ThemeChooser, and TopBar/Header/Footer fit together."],
   ["/sites/webhosting-coop", "Static sites", "Full dev environments for webhosting.coop, the blog, this dev site, and the theme example."],
   ["/townhall", "Townhall on Docker Compose", "The Linux-only Compose stack: app, file-backed stores, mock or real LDAP, seed and reset."],
+  ["/hestia", "HestiaNG locally & theming", "Run the Next.js Hestia panel in fixture mode — no server needed — and build a theme for it."],
   ["/troubleshooting", "Troubleshooting", "Frozen-lockfile failures, port collisions, stale themes, and other known traps."],
 ];
 
